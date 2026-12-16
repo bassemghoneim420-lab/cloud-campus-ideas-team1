@@ -14,7 +14,7 @@ Students often receive course materials through many different channels, such as
 - Students access files from any device
 - Files are organised by course and week
 - Students get a notification when new material is added
-- ## Benefits
+## Benefits
 - Saves time by keeping all course materials in one place
 - Reduces the risk of missing updates or using outdated files
 - Gives students easy access from any device
